@@ -10,7 +10,7 @@ TrenTorch runs from a local `pip install` — there's no hosted installer, no cl
 ## Install
 
 ```bash
-git clone https://github.com/Shashank-Tripathi-07/TrenTorch.git
+git clone https://github.com/TrenTorch/TrenTorch.git
 cd TrenTorch
 
 python3 -m venv .venv

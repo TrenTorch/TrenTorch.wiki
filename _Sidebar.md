@@ -9,4 +9,4 @@
 
 ---
 
-[Repository](https://github.com/Shashank-Tripathi-07/TrenTorch)
+[Repository](https://github.com/TrenTorch/TrenTorch)

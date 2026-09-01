@@ -1,6 +1,6 @@
 # Architecture
 
-The short version, for a contributor who wants the shape of the system without reading every source file. For full depth, the repo's own `docs/` carries the detailed versions: [`design.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/design.md) for pedagogical framing, [`system_design.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/system_design.md) for mechanics, [`deep-dive.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/deep-dive.md) for a step-by-step trace of what actually executes.
+The short version, for a contributor who wants the shape of the system without reading every source file. For full depth, the repo's own `docs/` carries the detailed versions: [`design.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/design.md) for pedagogical framing, [`system_design.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/system_design.md) for mechanics, [`deep-dive.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/deep-dive.md) for a step-by-step trace of what actually executes.
 
 ## From a module to a real, importable symbol
 
@@ -54,10 +54,10 @@ As of the 2026-08-27 optimization pass, the full pipeline runs in well under 4 m
 - **Right-sized one real training demo under CI.** A milestone's default demo trains for 50 epochs to show a convincing curve to a human — CI only needs to confirm it runs end-to-end, so it uses 5 epochs there while a real student still gets the full 50.
 - **Ran Stage 1's per-module loop in-process** instead of spawning two fresh Python subprocesses per module.
 
-Full detail, fix by fix, is in [`maintainer_use/CHANGELOG.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/maintainer_use/CHANGELOG.md).
+Full detail, fix by fix, is in [`maintainer_use/CHANGELOG.md`](https://github.com/TrenTorch/TrenTorch/blob/main/maintainer_use/CHANGELOG.md).
 
 ## Where to read next
 
-- [`docs/design.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/design.md) — the pedagogical framing and what this fork deliberately removed from upstream
-- [`docs/system_design.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/system_design.md) — dependencies, data flow, error handling
-- [`docs/cli_file_organization.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/cli_file_organization.md) — a map of `platforms/cli/` by file, with the gotchas
+- [`docs/design.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/design.md) — the pedagogical framing and what this fork deliberately removed from upstream
+- [`docs/system_design.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/system_design.md) — dependencies, data flow, error handling
+- [`docs/cli_file_organization.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/cli_file_organization.md) — a map of `platforms/cli/` by file, with the gotchas

@@ -1,6 +1,6 @@
 # CLI Reference
 
-Every `tren` command, condensed. For full flag-by-flag detail, see [`docs/command-reference.md`](https://github.com/Shashank-Tripathi-07/TrenTorch/blob/main/docs/command-reference.md) in the repo.
+Every `tren` command, condensed. For full flag-by-flag detail, see [`docs/command-reference.md`](https://github.com/TrenTorch/TrenTorch/blob/main/docs/command-reference.md) in the repo.
 
 ## `tren setup`
 

@@ -5,7 +5,7 @@ TrenTorch is an educational framework — every contribution should make a conce
 ## Setting up a dev environment
 
 ```bash
-git clone https://github.com/Shashank-Tripathi-07/TrenTorch.git
+git clone https://github.com/TrenTorch/TrenTorch.git
 cd TrenTorch
 
 python3 -m venv .venv
@@ -50,4 +50,4 @@ This is a solo/small-team fork with its own conventions (see `docs/design.md` fo
 
 ## Questions
 
-Open an issue, or check [`docs/`](https://github.com/Shashank-Tripathi-07/TrenTorch/tree/main/docs) — most "how does X actually work" questions are already answered there in more depth than fits here.
+Open an issue, or check [`docs/`](https://github.com/TrenTorch/TrenTorch/tree/main/docs) — most "how does X actually work" questions are already answered there in more depth than fits here.
