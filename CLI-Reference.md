@@ -24,7 +24,7 @@ First-time environment setup: virtual environment, toolchain (NumPy, Jupyter, Ju
 | `logo` | The TrenTorch logo, explained |
 | `reset` | Reset to a pristine state. `--force`/`-f`, `--keep-progress`, `--ci` |
 
-## `tren module` — the primary student workflow
+## `tren module`: the primary student workflow
 
 | Subcommand | Purpose |
 |---|---|
@@ -38,7 +38,7 @@ First-time environment setup: virtual environment, toolchain (NumPy, Jupyter, Ju
 | `list` | All available modules. `--json` |
 | `path NN` | A specific file path for IDE integration: `--notebook`, `--source`, or `--guide` |
 
-## `tren dev` — maintainer/CI tooling, not for students
+## `tren dev`: maintainer/CI tooling, not for students
 
 | Subcommand | Purpose |
 |---|---|
@@ -72,13 +72,13 @@ First-time environment setup: virtual environment, toolchain (NumPy, Jupyter, Ju
 
 | Subcommand | Purpose |
 |---|---|
-| `baseline` | Lightweight setup-validation benchmark, scored against a reference system out of 100. `--skip-submit` |
-| `capstone` | Full Module 20 performance evaluation. `--track {speed,compression,accuracy,efficiency,all}`, `--skip-submit` |
+| `baseline` | Lightweight setup-validation benchmark, scored against a reference system out of 100 |
+| `capstone` | Full Module 20 performance evaluation. `--track {speed,compression,accuracy,efficiency,all}` |
 
 ## `tren olympics`
 
-Competition events — currently a "coming soon" placeholder (`logo`, `status`).
+Competition events, currently a "coming soon" placeholder (`logo`, `status`).
 
 ## Global options
 
-`--version`, `--verbose`/`-v`, `--no-color` — apply to `tren` itself, before any subcommand.
+`--version`, `--verbose`/`-v`, `--no-color`: apply to `tren` itself, before any subcommand.
